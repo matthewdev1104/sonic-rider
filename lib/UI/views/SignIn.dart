@@ -1,8 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/ProviderModels/VerificationModel.dart';
-import 'package:fu_uber/Core/Utils/LogUtils.dart';
-import 'package:fu_uber/UI/widgets/OtpBottomSheet.dart';
+import 'package:sonic_rider/Core/ProviderModels/VerificationModel.dart';
+import 'package:sonic_rider/Core/Utils/LogUtils.dart';
+import 'package:sonic_rider/UI/widgets/OtpBottomSheet.dart';
 import 'package:provider/provider.dart';
 
 final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();

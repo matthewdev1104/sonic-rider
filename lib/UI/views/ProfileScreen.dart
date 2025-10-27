@@ -2,9 +2,9 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
-import 'package:fu_uber/Core/Constants/DemoData.dart';
-import 'package:fu_uber/Core/Models/UserDetails.dart';
-import 'package:fu_uber/UI/shared/CircularFlatButton.dart';
+import 'package:sonic_rider/Core/Constants/DemoData.dart';
+import 'package:sonic_rider/Core/Models/UserDetails.dart';
+import 'package:sonic_rider/UI/shared/CircularFlatButton.dart';
 
 class ProfileScreen extends StatefulWidget {
   // Material Page Route

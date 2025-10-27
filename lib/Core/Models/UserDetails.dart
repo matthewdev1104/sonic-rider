@@ -1,4 +1,4 @@
-import 'package:fu_uber/Core/Models/UserPlaces.dart';
+import 'package:sonic_rider/Core/Models/UserPlaces.dart';
 
 class UserDetails {
   String uuid;

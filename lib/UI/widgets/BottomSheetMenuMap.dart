@@ -1,15 +1,15 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/Constants/DemoData.dart';
-import 'package:fu_uber/Core/Constants/colorConstants.dart';
-import 'package:fu_uber/Core/ProviderModels/CurrentRideCreationModel.dart';
-import 'package:fu_uber/Core/ProviderModels/MapModel.dart';
-import 'package:fu_uber/Core/ProviderModels/UINotifiersModel.dart';
-import 'package:fu_uber/Core/Utils/BasicShapeUtils.dart';
-import 'package:fu_uber/UI/shared/CardSelectionCard.dart';
-import 'package:fu_uber/UI/views/OnGoingRideScreen.dart';
-import 'package:fu_uber/main.dart';
+import 'package:sonic_rider/Core/Constants/DemoData.dart';
+import 'package:sonic_rider/Core/Constants/colorConstants.dart';
+import 'package:sonic_rider/Core/ProviderModels/CurrentRideCreationModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/MapModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/UINotifiersModel.dart';
+import 'package:sonic_rider/Core/Utils/BasicShapeUtils.dart';
+import 'package:sonic_rider/UI/shared/CardSelectionCard.dart';
+import 'package:sonic_rider/UI/views/OnGoingRideScreen.dart';
+import 'package:sonic_rider/main.dart';
 import 'package:provider/provider.dart';
 
 class BottomSheetMapMenu extends StatelessWidget {

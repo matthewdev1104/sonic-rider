@@ -1,10 +1,10 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/Enums/Enums.dart';
-import 'package:fu_uber/Core/ProviderModels/RideBookedModel.dart';
-import 'package:fu_uber/Core/Utils/BasicShapeUtils.dart';
-import 'package:fu_uber/UI/widgets/DriverDetailsWithPin.dart';
-import 'package:fu_uber/UI/widgets/DriverReachedWidget.dart';
+import 'package:sonic_rider/Core/Enums/Enums.dart';
+import 'package:sonic_rider/Core/ProviderModels/RideBookedModel.dart';
+import 'package:sonic_rider/Core/Utils/BasicShapeUtils.dart';
+import 'package:sonic_rider/UI/widgets/DriverDetailsWithPin.dart';
+import 'package:sonic_rider/UI/widgets/DriverReachedWidget.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:provider/provider.dart';
 import 'package:sliding_up_panel/sliding_up_panel.dart';

@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.sahdeepsingh.fu_uber">
+    package="com.matthewdev1104.sonic_rider">
 
     <!-- io.flutter.app.FlutterApplication is an android.app.Application that
          calls FlutterMain.startInitialization(this); in its onCreate method.
@@ -13,10 +13,10 @@
     <application
         android:name="io.flutter.app.FlutterApplication"
         android:icon="@mipmap/ic_launcher"
-        android:label="Fuber"
+        android:label="Sonic Rider"
         tools:ignore="GoogleAppIndexingWarning">
            <activity
-            android:name="com.sahdeepsingh.fu_uber.MainActivity"
+            android:name="com.matthewdev1104.sonic_rider.MainActivity"
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
             android:hardwareAccelerated="true"
             android:launchMode="singleTop"

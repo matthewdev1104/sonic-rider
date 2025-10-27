@@ -1,7 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/ProviderModels/RideBookedModel.dart';
-import 'package:fu_uber/UI/views/MainScreen.dart';
+import 'package:sonic_rider/Core/ProviderModels/RideBookedModel.dart';
+import 'package:sonic_rider/UI/views/MainScreen.dart';
 import 'package:provider/provider.dart';
 
 class DriverDetailsWithPin extends StatelessWidget {

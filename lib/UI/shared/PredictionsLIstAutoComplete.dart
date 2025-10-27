@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/UI/widgets/PredictionItemView.dart';
+import 'package:sonic_rider/UI/widgets/PredictionItemView.dart';
 import 'package:google_maps_webservice/places.dart';
 
 /// An list picker like Widget with textField to show

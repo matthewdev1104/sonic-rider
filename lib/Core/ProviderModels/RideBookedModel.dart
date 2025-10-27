@@ -1,14 +1,14 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:fu_uber/Core/Constants/Constants.dart';
-import 'package:fu_uber/Core/Constants/DemoData.dart';
-import 'package:fu_uber/Core/Constants/colorConstants.dart';
-import 'package:fu_uber/Core/Enums/Enums.dart';
-import 'package:fu_uber/Core/Models/Drivers.dart';
-import 'package:fu_uber/Core/Repository/mapRepository.dart';
-import 'package:fu_uber/Core/Utils/LogUtils.dart';
-import 'package:fu_uber/Core/Utils/Utils.dart';
+import 'package:sonic_rider/Core/Constants/Constants.dart';
+import 'package:sonic_rider/Core/Constants/DemoData.dart';
+import 'package:sonic_rider/Core/Constants/colorConstants.dart';
+import 'package:sonic_rider/Core/Enums/Enums.dart';
+import 'package:sonic_rider/Core/Models/Drivers.dart';
+import 'package:sonic_rider/Core/Repository/mapRepository.dart';
+import 'package:sonic_rider/Core/Utils/LogUtils.dart';
+import 'package:sonic_rider/Core/Utils/Utils.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
 class RideBookedModel extends ChangeNotifier {

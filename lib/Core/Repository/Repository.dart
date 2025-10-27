@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:fu_uber/Core/Enums/Enums.dart';
-import 'package:fu_uber/Core/Models/Drivers.dart';
-import 'package:fu_uber/Core/Models/UserPlaces.dart';
-import 'package:fu_uber/Core/Networking/ApiProvider.dart';
+import 'package:sonic_rider/Core/Enums/Enums.dart';
+import 'package:sonic_rider/Core/Models/Drivers.dart';
+import 'package:sonic_rider/Core/Models/UserPlaces.dart';
+import 'package:sonic_rider/Core/Networking/ApiProvider.dart';
 
 class Repository {
   static Future<AuthStatus> isUserAlreadyAuthenticated() async {

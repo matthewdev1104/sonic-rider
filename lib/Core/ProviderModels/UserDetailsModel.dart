@@ -1,8 +1,8 @@
 import 'package:flutter/cupertino.dart';
-import 'package:fu_uber/Core/Constants/DemoData.dart';
-import 'package:fu_uber/Core/Models/UserDetails.dart';
-import 'package:fu_uber/Core/Models/UserPlaces.dart';
-import 'package:fu_uber/Core/Repository/Repository.dart';
+import 'package:sonic_rider/Core/Constants/DemoData.dart';
+import 'package:sonic_rider/Core/Models/UserDetails.dart';
+import 'package:sonic_rider/Core/Models/UserPlaces.dart';
+import 'package:sonic_rider/Core/Repository/Repository.dart';
 
 class UserDetailsModel extends ChangeNotifier {
   String uuid;

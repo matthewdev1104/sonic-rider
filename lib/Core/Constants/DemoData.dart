@@ -1,8 +1,8 @@
-import 'package:fu_uber/Core/Enums/Enums.dart';
-import 'package:fu_uber/Core/Models/CarTypeMenu.dart';
-import 'package:fu_uber/Core/Models/Drivers.dart';
-import 'package:fu_uber/Core/Models/UserDetails.dart';
-import 'package:fu_uber/Core/Models/UserPlaces.dart';
+import 'package:sonic_rider/Core/Enums/Enums.dart';
+import 'package:sonic_rider/Core/Models/CarTypeMenu.dart';
+import 'package:sonic_rider/Core/Models/Drivers.dart';
+import 'package:sonic_rider/Core/Models/UserDetails.dart';
+import 'package:sonic_rider/Core/Models/UserPlaces.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
 class DemoData {
@@ -54,8 +54,8 @@ class DemoData {
   static UserDetails currentUserDetails = UserDetails(
       "FDSfdfdsafFtt324sdf",
       "https://i.pinimg.com/originals/61/36/8f/61368f9b0c3b7fcd22a4a1fbd4c28864.jpg",
-      "Sahdeep Singh",
-      "sahdeepsingh98@gmail.com",
+      "Matthew Guo",
+      "matthewguoddev1104@gmail.com",
       "0123456789",
       null,
       previousRides,

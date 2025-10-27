@@ -2,8 +2,8 @@ import 'dart:convert';
 import 'dart:core';
 import 'dart:math' as Math;
 
-import 'package:fu_uber/Core/Constants/Constants.dart';
-import 'package:fu_uber/Core/Utils/LogUtils.dart';
+import 'package:sonic_rider/Core/Constants/Constants.dart';
+import 'package:sonic_rider/Core/Utils/LogUtils.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:google_maps_webservice/places.dart';

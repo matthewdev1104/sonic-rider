@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
-import 'package:fu_uber/Core/Enums/Enums.dart';
-import 'package:fu_uber/Core/Repository/Repository.dart';
+import 'package:sonic_rider/Core/Enums/Enums.dart';
+import 'package:sonic_rider/Core/Repository/Repository.dart';
 
 class VerificationModel extends ChangeNotifier {
   String phoneNumber;

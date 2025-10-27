@@ -1,8 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/ProviderModels/VerificationModel.dart';
-import 'package:fu_uber/UI/shared/ErrorDialogue.dart';
-import 'package:fu_uber/UI/views/LocationPermissionScreen.dart';
+import 'package:sonic_rider/Core/ProviderModels/VerificationModel.dart';
+import 'package:sonic_rider/UI/shared/ErrorDialogue.dart';
+import 'package:sonic_rider/UI/views/LocationPermissionScreen.dart';
 import 'package:pin_code_text_field/pin_code_text_field.dart';
 import 'package:provider/provider.dart';
 

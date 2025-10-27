@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:fu_uber/Core/ProviderModels/CurrentRideCreationModel.dart';
-import 'package:fu_uber/Core/ProviderModels/MapModel.dart';
-import 'package:fu_uber/Core/ProviderModels/NearbyDriversModel.dart';
-import 'package:fu_uber/Core/ProviderModels/PermissionHandlerModel.dart';
-import 'package:fu_uber/Core/ProviderModels/RideBookedModel.dart';
-import 'package:fu_uber/Core/ProviderModels/UINotifiersModel.dart';
-import 'package:fu_uber/Core/ProviderModels/UserDetailsModel.dart';
-import 'package:fu_uber/Core/ProviderModels/VerificationModel.dart';
-import 'package:fu_uber/UI/views/LocationPermissionScreen.dart';
-import 'package:fu_uber/UI/views/MainScreen.dart';
-import 'package:fu_uber/UI/views/OnGoingRideScreen.dart';
-import 'package:fu_uber/UI/views/ProfileScreen.dart';
-import 'package:fu_uber/UI/views/SignIn.dart';
+import 'package:sonic_rider/Core/ProviderModels/CurrentRideCreationModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/MapModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/NearbyDriversModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/PermissionHandlerModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/RideBookedModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/UINotifiersModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/UserDetailsModel.dart';
+import 'package:sonic_rider/Core/ProviderModels/VerificationModel.dart';
+import 'package:sonic_rider/UI/views/LocationPermissionScreen.dart';
+import 'package:sonic_rider/UI/views/MainScreen.dart';
+import 'package:sonic_rider/UI/views/OnGoingRideScreen.dart';
+import 'package:sonic_rider/UI/views/ProfileScreen.dart';
+import 'package:sonic_rider/UI/views/SignIn.dart';
 import 'package:provider/provider.dart';
 
 void main() => runApp(MyApp());
@@ -57,7 +57,7 @@ class MyApp extends StatelessWidget {
         )
       ],
       child: MaterialApp(
-          title: 'Fu_Uber',
+          title: 'Sonic Rider',
           theme: ThemeData(
             primarySwatch: Colors.blue,
           ),

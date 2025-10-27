@@ -1,4 +1,4 @@
-package com.aeologic.fu_uber
+package com.matthewdev1104.sonic_rider
 
 import androidx.annotation.NonNull;
 import io.flutter.embedding.android.FlutterActivity

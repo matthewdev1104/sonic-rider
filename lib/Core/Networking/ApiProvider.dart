@@ -1,5 +1,5 @@
-import 'package:fu_uber/Core/Constants/DemoData.dart';
-import 'package:fu_uber/Core/Models/Drivers.dart';
+import 'package:sonic_rider/Core/Constants/DemoData.dart';
+import 'package:sonic_rider/Core/Models/Drivers.dart';
 
 class ApiProvider {
   static Future<int> sendOtpToUser(String phone) async {

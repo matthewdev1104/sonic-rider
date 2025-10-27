@@ -1,4 +1,4 @@
-package com.sahdeepsingh.fu_uber;
+package com.matthewdev1104.sonic_rider;
 
 import android.os.Bundle;
 
